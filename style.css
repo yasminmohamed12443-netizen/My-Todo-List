@@ -8,20 +8,18 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #F5EBDD;
-    color: #493B36;
+   background: linear-gradient(135deg, #FCE4EC, #E8DDF8, #F5EBDD);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
 /* Header */
-
-header {
-    background-color: #641E32;
-    color: white;
-    text-align: center;
-    padding: 35px 20px;
+header{
+background: linear-gradient(135deg, #D65A83, #8E6AC8);
+color: white;
+text-align: center;
+padding: 35px 20px;
 }
 
 header h1 {
@@ -83,7 +81,7 @@ main {
 }
 
 .input-section button {
-    background-color: #641E32;
+    background-color: #e27796;
     color: white;
     border: none;
     padding: 13px 20px;
@@ -124,14 +122,6 @@ main {
     font-size: 14px;
 }
 
-/* Footer */
-
-footer {
-    background-color: #493B36;
-    color: white;
-    text-align: center;
-    padding: 18px;
-}
 
 /* Responsive Design */
 
@@ -146,4 +136,49 @@ footer {
         gap: 10px;
     }
 
+}
+/* Task Buttons */
+
+#taskList li button {
+    border: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+/* Complete Button */
+
+#taskList li button:first-of-type {
+    background-color: #4CAF50;
+}
+
+#taskList li button:first-of-type:hover {
+    background-color: #388E3C;
+}
+
+/* Delete Button */
+
+#taskList li button:last-of-type {
+    background-color: #D9534F;
+}
+
+#taskList li button:last-of-type:hover {
+    background-color: #B52B27;
+}
+.input-section button {
+    background: linear-gradient(135deg, #D65A83, #8E6AC8);
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-section button:hover {
+    background: linear-gradient(135deg, #8E6AC8, #D65A83);
+    transform: translateY(-2px);
 }
